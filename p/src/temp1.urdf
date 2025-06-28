@@ -1,0 +1,248 @@
+<?xml version="1.0"?><robot name="pepe">
+	<link name="0">
+		<visual>
+			<geometry>
+				<cylinder length="0.28268683607509365" radius="0.13511466237973213"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="0.28268683607509365" radius="0.13511466237973213"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="0.016212889342512422"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="11">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="22">
+		<visual>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="2.108897618305478"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="23">
+		<visual>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="2.108897618305478"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="34">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="35">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="16">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="27">
+		<visual>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="2.108897618305478"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="28">
+		<visual>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.4903758865268586" radius="0.6711272982150115"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="2.108897618305478"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="39">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<link name="310">
+		<visual>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</visual>
+		<collision>
+			<geometry>
+				<cylinder length="1.462404844040547" radius="0.978637827122585"/>
+			</geometry>
+		</collision>
+		<inertial>
+			<mass value="4.400089258998897"/>
+			<inertia ixx="0.03" iyy="0.03" izz="0.03" ixy="0" ixz="0" iyx="0"/>
+		</inertial>
+	</link>
+	<joint name="11_to_0" type="revolute">
+		<parent link="0"/>
+		<child link="11"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="4.1118947933989105 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+	<joint name="22_to_11" type="revolute">
+		<parent link="11"/>
+		<child link="22"/>
+		<axis xyz="1 0 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="7.4196256185680625 2.689288302651344 5.47432060624785" xyz="0.6195106482531031 0.2263386657565938 0.8115831843144343"/>
+	</joint>
+	<joint name="23_to_11" type="revolute">
+		<parent link="11"/>
+		<child link="23"/>
+		<axis xyz="1 0 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="11.129438427852094 2.689288302651344 5.47432060624785" xyz="0.6195106482531031 0.2263386657565938 0.8115831843144343"/>
+	</joint>
+	<joint name="34_to_11" type="revolute">
+		<parent link="11"/>
+		<child link="34"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="8.223789586797821 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+	<joint name="35_to_11" type="revolute">
+		<parent link="11"/>
+		<child link="35"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="10.279736983497276 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+	<joint name="16_to_0" type="revolute">
+		<parent link="0"/>
+		<child link="16"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="6.167842190098366 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+	<joint name="27_to_16" type="revolute">
+		<parent link="16"/>
+		<child link="27"/>
+		<axis xyz="1 0 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="7.4196256185680625 2.689288302651344 5.47432060624785" xyz="0.6195106482531031 0.2263386657565938 0.8115831843144343"/>
+	</joint>
+	<joint name="28_to_16" type="revolute">
+		<parent link="16"/>
+		<child link="28"/>
+		<axis xyz="1 0 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="11.129438427852094 2.689288302651344 5.47432060624785" xyz="0.6195106482531031 0.2263386657565938 0.8115831843144343"/>
+	</joint>
+	<joint name="39_to_16" type="revolute">
+		<parent link="16"/>
+		<child link="39"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="8.223789586797821 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+	<joint name="310_to_16" type="revolute">
+		<parent link="16"/>
+		<child link="310"/>
+		<axis xyz="0 1 0"/>
+		<limit effort="1" upper="-3.1415" lower="3.1415" velocity="1"/>
+		<origin rpy="10.279736983497276 1.1578474589328271 2.241885289626584" xyz="0.27029569227899475 0.44328836158029006 0.8722527193328989"/>
+	</joint>
+</robot>
